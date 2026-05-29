@@ -1,0 +1,89 @@
+body {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+.hero-overlay {
+  background: radial-gradient(circle at top left, rgba(59, 130, 246, 0.16), transparent 40%),
+    radial-gradient(circle at bottom right, rgba(16, 185, 129, 0.12), transparent 30%);
+}
+.project-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 24px 45px rgba(15, 23, 42, 0.14);
+}
+.toast {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 50;
+  min-width: 220px;
+}
+
+#mobile-controls {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.control-button {
+  min-width: 64px;
+  border-radius: 1rem;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  background: rgba(15, 23, 42, 0.95);
+  color: #f8fafc;
+  font-size: 1.15rem;
+  font-weight: 700;
+  padding: 0.85rem 1rem;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.control-button:active {
+  transform: translateY(1px);
+}
+
+#game-canvas {
+  image-rendering: optimizeQuality;
+}
+
+body.light {
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+body.light .bg-slate-950,
+body.light .bg-slate-950\/95,
+body.light .bg-slate-950\/80,
+body.light .bg-slate-900,
+body.light .bg-slate-900\/95,
+body.light .bg-slate-900\/90 {
+  background-color: #f8fafc !important;
+}
+
+body.light .bg-slate-900\/80 {
+  background-color: rgba(241, 245, 249, 0.95) !important;
+  color: #0f172a !important;
+}
+
+body.light .border-slate-800,
+body.light .border-slate-900\/80,
+body.light .border-slate-700 {
+  border-color: #cbd5e1 !important;
+}
+
+body.light .text-slate-100,
+body.light .text-white {
+  color: #0f172a !important;
+}
+
+body.light .text-slate-200,
+body.light .text-slate-300,
+body.light .text-slate-400 {
+  color: #475569 !important;
+}
+
+body.light .hover\:bg-slate-800:hover {
+  background-color: #e2e8f0 !important;
+}
+
+
